@@ -11,7 +11,7 @@ Data Science Final Project, built on **ReadyStock**, the 3rd-year team's emergen
 | Course | CS 4102 |
 | Partner project | ReadyStock by **Team Druzhna** (3rd Year, CS 3104): Aguilar, Azelle Ann; Cobales, Jade Ann; Vinluan, Joshua Philip; Fabellar, Frances Iroll. [heeyzelnut/ReadyStock](https://github.com/heeyzelnut/ReadyStock) |
 | AI Final Project | [Cloyd-Castillo/ReadyStock-AI](https://github.com/Cloyd-Castillo/ReadyStock-AI) |
-| Video | [Video presentation link: to follow] |
+| Video | [Watch the video presentation](https://drive.google.com/file/d/1Ht_wzIhCpm-F46ZvmPpNt7-k_ksyf8lK/view?usp=sharing) |
 
 ---
 
