@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo/readystock_logo.png" alt="ReadyStock logo" width="360"></p>
+
 # ReadyStock Typhoon Readiness
 
 **How often and when do typhoons hit the Philippines, how long do they last, and how many days of supplies should a household keep?**
